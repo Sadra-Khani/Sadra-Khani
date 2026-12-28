@@ -16,10 +16,6 @@
 - **AI Tools:** Claude Code, Cursor, ChatGPT
 - **Focus:** Rapid prototyping, AI-assisted development, clean UI
 
-## 🎬 Also
-
-I run an AI content page on Instagram: [@_dastan._.ai_](https://www.instagram.com/_dastan._.ai_)
-
 ## 📫 Contact
 
 - Email: sadrakhn1@gmail.com
